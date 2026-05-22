@@ -1,0 +1,13 @@
+Material UI	npm install @mui/material @emotion/react @emotion/styled	The most popular React UI framework, implementing Google's Material Design. Extensive component library and customization tools.
+
+Ant Design	npm install antd	A comprehensive design system from Alibaba, known for its enterprise-quality components and rich documentation.
+
+Chakra UI	npm install @chakra-ui/react @emotion/react @emotion/styled framer-motion	Modern, modular, and accessible library with a focus on developer experience and simple styling.
+
+Mantine	npm install @mantine/core @mantine/hooks	Over 100 fully functional React components with extensive hooks, built with TypeScript.
+
+Semantic UI React	npm install semantic-ui-react semantic-ui-css	Official React integration for Semantic UI, focusing on clear, human-friendly HTML.
+
+React Bootstrap	npm install react-bootstrap bootstrap	Rebuilt Bootstrap components for React, maintaining the familiar Bootstrap styling.
+
+Radix UI	npm install @radix-ui/react-*	Unstyled, accessible components designed for high customization.
